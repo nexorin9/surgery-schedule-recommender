@@ -1,0 +1,50 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Logs
+logs/
+*.log
+
+# Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Data (runtime)
+data/
+*.db
+*.sqlite
+
+# Temporary files
+*.tmp
+*.temp
+*.temp.*
+tmp/
+temp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific (round metadata - not for GitHub)
+score.json
+progress.txt
+task.json
+*.tgz
+
+# Next/Nuxt
+.next/
+.nuxt/

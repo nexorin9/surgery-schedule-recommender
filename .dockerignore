@@ -1,0 +1,59 @@
+# Dependencies
+node_modules
+npm-debug.log*
+
+# Build outputs
+dist
+build
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE and editor
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Runtime data
+data/
+*.db
+*.sqlite
+
+# Test coverage
+coverage
+.nyc_output
+
+# Git
+.git
+.gitignore
+
+# Documentation (we include README in the image explicitly if needed)
+README.md
+README_EN.md
+*.md
+
+# Docker files (keep the Dockerfile itself)
+Dockerfile
+.dockerignore
+
+# CI/CD
+.github
+.gitlab-ci.yml
+.travis.yml
+
+# Misc
+*.log
+*.tmp
+*.temp
+*.bak
